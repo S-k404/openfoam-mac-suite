@@ -2,14 +2,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
-    <img src=".github/assets/banner-light.svg" alt="OpenFOAM Mac Suite: A turnkey OpenFOAM v2512 CFD environment for Apple Silicon and Intel Macs, with live dashboards and aero tooling." width="100%">
+    <img src=".github/assets/banner-light.svg" alt="OpenFOAM Mac Suite: A turnkey OpenFOAM v2512 CFD environment for Macs and Windows 11 (WSL2), with live dashboards and aero tooling." width="100%">
   </picture>
 </p>
 <!-- /datasheet:banner -->
 
 # OpenFOAM Mac Suite
 
-**A turnkey OpenFOAM v2512 CFD environment for Apple Silicon and Intel Macs, pairing a Docker solver runtime with native macOS ParaView, live convergence monitoring, and an aerodynamics toolkit.**
+**A turnkey OpenFOAM v2512 CFD environment for Apple Silicon and Intel Macs and for Windows 11 (Docker Desktop on WSL2), pairing a Docker solver runtime with native ParaView, live convergence monitoring, and an aerodynamics toolkit.**
 
 <!-- datasheet:figure -->
 ## At a glance
